@@ -1,4 +1,4 @@
-from database import Base
+from app.database import Base
 from sqlalchemy import Boolean, Integer, Numeric, String, ForeignKey
 from sqlalchemy.orm import mapped_column, Mapped, relationship
 
