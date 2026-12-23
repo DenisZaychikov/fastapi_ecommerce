@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 
-from routers import categories, products
+from app.routers import categories, products
 
 app = FastAPI()
 

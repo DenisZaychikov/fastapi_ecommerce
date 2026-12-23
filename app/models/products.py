@@ -5,7 +5,7 @@ from sqlalchemy.orm import mapped_column, Mapped, relationship
 from typing import TYPE_CHECKING
 
 if TYPE_CHECKING:
-    from models.categories import Category
+    from app.models.categories import Category
 
 from decimal import Decimal
 
